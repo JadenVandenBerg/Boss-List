@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boss List</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+    <h1>Boss List</h1>
+    <div class="app-container">
+        <div id="list-overview" class="overview-container">
+            <!-- Overview of lists will be dynamically added here -->
+        </div>
+        <div class="todo-container">
+            <button id="random-game-picker">Pick Random Game</button>
+            <div id="random-game-result" style="margin-top:8px; font-weight:bold;"></div>
+            <div class="list-selector">
+                <select id="list-selector">
+                    <!-- Lists will be dynamically added here -->
+                </select>
+                <button id="add-list">New List</button>
+                <button id="delete-list" class="delete-list">Delete List</button>
+            </div>
+            <div>
+                <input type="text" id="todo-input" class="todo-input" placeholder="Add a new task...">
+                <button id="add-todo" class="todo-add">Add</button>
+            </div>
+            <input type="text" id="search-input" class="search-input" placeholder="Search tasks...">
+            <ul id="todo-list" class="todo-list"></ul>
+        </div>
+        <!--<div id="stats-panel"></div>-->
+    </div>
+</body>
+</html>

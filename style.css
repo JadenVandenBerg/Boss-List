@@ -1,0 +1,176 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+h1 {
+    text-align: center;
+}
+.todo-container {
+    width: 65%;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.overview-container {
+    width: 30%;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.todo-input {
+    width: calc(100% - 190px);
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.todo-add, #random-game-picker {
+    padding: 10px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 150px;
+}
+
+.delete_button {
+    padding: 5px;
+    background: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 75px;
+}
+
+#random-game-picker {
+    width: 100%;
+}
+
+.todo-add:hover {
+    background: #0056b3;
+}
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}
+.todo-delete {
+    background: #FF4136;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.todo-delete:hover {
+    background: #c7001a;
+}
+.list-selector {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.list-selector select {
+    width: calc(100% - 160px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.list-selector button {
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.list-selector button:hover {
+    background: #218838;
+}
+.delete-list {
+    padding: 10px;
+    background: #FF4136;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete-list:hover {
+    background: #c7001a;
+}
+.search-input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.app-container {
+    display: flex;
+    flex-direction: row;
+}
+table {
+    background: #bbbbbb;
+    border: 2px solid black;
+    border-collapse: collapse;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+}
+
+body, html {
+    width: 100%;
+    margin: 0;
+}
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+table tr:nth-child(even) {
+    background-color: #e7e7e7;
+}
+
+table tr:nth-child(2) {
+    background-color: #d2d2d2;
+}
+
+table tr:first-child {
+    text-align: center;
+    background-color: #e5e5e5;
+}
+
+table tr:first-child td {
+    padding: 20px;
+    font-family: tahoma;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.tableContainer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start
+}

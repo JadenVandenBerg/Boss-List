@@ -1,0 +1,1588 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT Leaderboards</title>
+    <style id="styler">
+    .views {
+    display: show;
+    }
+    .likes {
+    display: none;
+    }
+    .comments {
+    display: none;
+    }
+    .length {
+    display: none;
+    }
+    .numBosses {
+    display: none;
+    }
+    .vpg {
+    display: none;
+    }
+    .lpg {
+    display: none;
+    }
+    .worstBoss {
+                display: none;
+                }
+    </style>
+    <script>
+        function reorder() {
+            const selectElement = document.getElementById('order-by');
+            const selectedValue = selectElement.value;
+
+            if (selectedValue == "views") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: show;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "likes") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: show;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "comments") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: show;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "length") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: show;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "numBosses") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: show;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "vpg") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: show;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "lpg") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: show;
+                }
+                .worstBoss {
+                display: none;
+                }
+                `;
+            }
+            else if (selectedValue == "worstBoss") {
+                document.getElementById("styler").innerHTML = `
+                .views {
+                display: none;
+                }
+                .likes {
+                display: none;
+                }
+                .comments {
+                display: none;
+                }
+                .length {
+                display: none;
+                }
+                .numBosses {
+                display: none;
+                }
+                .vpg {
+                display: none;
+                }
+                .lpg {
+                display: none;
+                }
+                .worstBoss {
+                display: show;
+                }
+                `;
+            }
+        }
+    </script>
+</head>
+<body>
+
+        <table  class="views">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="likes">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="comments">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="length">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="numBosses">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="vpg">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="lpg">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+    </table>
+    
+        <table  class="worstBoss">
+            <tr>
+                <td>Position</td><td>Game</td><td>Views Per Boss</td><td>Views</td><td>Likes</td><td>Comments</td><td>Length</td><td>Num Bosses</td><td>Average Length</td><td>Worst Boss Views</td>
+            </tr>
+        
+            <tr>
+                <td>1</td><td>Kirby: Nightmare in Dream Land</td><td>171.00</td><td>3078</td><td>62</td><td>7</td><td>1277</td><td>18</td></td><td>70.94</td><td>45</td>
+            </tr>
+            
+            <tr>
+                <td>2</td><td>Kirby & The Amazing Mirror</td><td>105.39</td><td>1897</td><td>33</td><td>2</td><td>1759</td><td>18</td></td><td>97.72</td><td>32</td>
+            </tr>
+            
+            <tr>
+                <td>3</td><td>Cuphead</td><td>296.45</td><td>8597</td><td>140</td><td>13</td><td>3614</td><td>29</td></td><td>124.62</td><td>17</td>
+            </tr>
+            
+            <tr>
+                <td>4</td><td>Terraria</td><td>16.00</td><td>16</td><td>2</td><td>0</td><td>147</td><td>1</td></td><td>147.00</td><td>16</td>
+            </tr>
+            
+            <tr>
+                <td>5</td><td>Islets</td><td>40.24</td><td>684</td><td>19</td><td>4</td><td>2148</td><td>17</td></td><td>126.35</td><td>14</td>
+            </tr>
+            
+            <tr>
+                <td>6</td><td>Super Meat Boy Forever</td><td>141.60</td><td>708</td><td>9</td><td>0</td><td>1658</td><td>5</td></td><td>331.60</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>7</td><td>New Super Mario Bros.</td><td>59.79</td><td>1136</td><td>11</td><td>4</td><td>2154</td><td>19</td></td><td>113.37</td><td>13</td>
+            </tr>
+            
+            <tr>
+                <td>8</td><td>Steamworld Dig</td><td>10.00</td><td>10</td><td>0</td><td>0</td><td>465</td><td>1</td></td><td>465.00</td><td>10</td>
+            </tr>
+            
+            <tr>
+                <td>9</td><td>Kirby's Return to Dream Land</td><td>51.53</td><td>979</td><td>23</td><td>4</td><td>2417</td><td>19</td></td><td>127.21</td><td>9</td>
+            </tr>
+            
+            <tr>
+                <td>10</td><td>Yoshi's Island: Super Mario Advance 3</td><td>84.89</td><td>764</td><td>12</td><td>2</td><td>1200</td><td>9</td></td><td>133.33</td><td>7</td>
+            </tr>
+            
+            <tr>
+                <td>11</td><td>Mario and Luigi: Superstar Saga</td><td>32.12</td><td>257</td><td>3</td><td>0</td><td>3062</td><td>8</td></td><td>382.75</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>12</td><td>Kirby's Dream Land</td><td>18.00</td><td>144</td><td>2</td><td>0</td><td>452</td><td>8</td></td><td>56.50</td><td>6</td>
+            </tr>
+            
+            <tr>
+                <td>13</td><td>Metroid: Zero Mission</td><td>48.00</td><td>432</td><td>14</td><td>4</td><td>1487</td><td>9</td></td><td>165.22</td><td>5</td>
+            </tr>
+            
+            <tr>
+                <td>14</td><td>Pixel Gun 3D</td><td>114.61</td><td>3782</td><td>31</td><td>4</td><td>1535</td><td>33</td></td><td>46.52</td><td>4</td>
+            </tr>
+            
+            <tr>
+                <td>15</td><td>Kirby's Epic Yarn</td><td>51.15</td><td>665</td><td>24</td><td>0</td><td>1899</td><td>13</td></td><td>146.08</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>16</td><td>Cave Crawler</td><td>3.00</td><td>3</td><td>0</td><td>0</td><td>15</td><td>1</td></td><td>15.00</td><td>3</td>
+            </tr>
+            
+            <tr>
+                <td>17</td><td>Hollow Knight</td><td>61.12</td><td>2934</td><td>86</td><td>19</td><td>9127</td><td>48</td></td><td>190.15</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>18</td><td>Berry</td><td>5.00</td><td>10</td><td>0</td><td>0</td><td>288</td><td>2</td></td><td>144.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>19</td><td>Shovel Knight: Specter of Torment</td><td>10.38</td><td>135</td><td>10</td><td>0</td><td>1431</td><td>13</td></td><td>110.08</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>20</td><td>Shovel Knight: Shovel of Hope</td><td>9.78</td><td>176</td><td>18</td><td>2</td><td>1968</td><td>18</td></td><td>109.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>21</td><td>Robot Wants Kitty</td><td>2.00</td><td>2</td><td>0</td><td>0</td><td>53</td><td>1</td></td><td>53.00</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>22</td><td>Robot Wants Kitty Mobile</td><td>5.33</td><td>16</td><td>1</td><td>0</td><td>157</td><td>3</td></td><td>52.33</td><td>2</td>
+            </tr>
+            
+            <tr>
+                <td>23</td><td>Kirby: Mass Attack</td><td>62.88</td><td>503</td><td>17</td><td>0</td><td>1272</td><td>8</td></td><td>159.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>24</td><td>Wuppo</td><td>6.55</td><td>131</td><td>7</td><td>4</td><td>2917</td><td>20</td></td><td>145.85</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>25</td><td>Donkey Kong Country</td><td>8.57</td><td>60</td><td>2</td><td>1</td><td>896</td><td>7</td></td><td>128.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>26</td><td>Robot Wants Fishy</td><td>3.50</td><td>21</td><td>0</td><td>0</td><td>484</td><td>6</td></td><td>80.67</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>27</td><td>Wanderer</td><td>11.67</td><td>35</td><td>5</td><td>1</td><td>204</td><td>3</td></td><td>68.00</td><td>1</td>
+            </tr>
+            
+            <tr>
+                <td>28</td><td>Shovel Knight: Showdown</td><td>24.83</td><td>298</td><td>5</td><td>0</td><td>15292</td><td>12</td></td><td>1274.33</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>29</td><td>Undertale</td><td>19.41</td><td>427</td><td>30</td><td>27</td><td>6285</td><td>22</td></td><td>285.68</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>30</td><td>Guacamelee!</td><td>1.83</td><td>11</td><td>0</td><td>0</td><td>1495</td><td>6</td></td><td>249.17</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>31</td><td>Super Mario Galaxy</td><td>3.88</td><td>31</td><td>1</td><td>0</td><td>1328</td><td>8</td></td><td>166.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>32</td><td>Shovel Knight: King of Cards</td><td>27.95</td><td>615</td><td>18</td><td>1</td><td>3496</td><td>22</td></td><td>158.91</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>33</td><td>Super Metroid</td><td>6.67</td><td>40</td><td>0</td><td>0</td><td>933</td><td>6</td></td><td>155.50</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>34</td><td>SHEEPO</td><td>4.60</td><td>23</td><td>1</td><td>0</td><td>690</td><td>5</td></td><td>138.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>35</td><td>Shovel Knight: Plague of Shadows</td><td>4.24</td><td>72</td><td>3</td><td>0</td><td>2322</td><td>17</td></td><td>136.59</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>36</td><td>Tails of Iron</td><td>5.50</td><td>121</td><td>10</td><td>0</td><td>2694</td><td>22</td></td><td>122.45</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>37</td><td>Robot Wants Puppy</td><td>0.50</td><td>1</td><td>0</td><td>0</td><td>236</td><td>2</td></td><td>118.00</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>38</td><td>Garfield And His Nine Lives</td><td>3.00</td><td>9</td><td>0</td><td>0</td><td>224</td><td>3</td></td><td>74.67</td><td>0</td>
+            </tr>
+            
+            <tr>
+                <td>39</td><td>Hollow Knight: Radiant</td><td>56.50</td><td>678</td><td>17</td><td>7</td><td>865</td><td>12</td></td><td>72.08</td><td>0</td>
+            </tr>
+            
+    </table>
+    
+<form onsubmit="event.preventDefault(); reorder();">
+    <label for="order-by">Order By:</label>
+    <select id="order-by" name="order-by">
+        <option value="views">Views</option>
+        <option value="likes">Likes</option>
+        <option value="comments">Comments</option>
+        <option value="length">Length</option>
+        <option value="numBosses">Number of Bosses</option>
+        <option value="vpg">Views Per Boss</option>
+        <option value="lpg">Average Length</option>
+        <option value="worstBoss">Worst Boss Views</option>
+    </select>
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>

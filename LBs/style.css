@@ -1,0 +1,75 @@
+table {
+    background: #ffffff;
+    border: 2px solid black;
+    border-collapse: collapse;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+}
+
+body, html {
+    width: 100%;
+    margin: 0;
+}
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+table tr {
+    background-color: #eecd90;
+}
+
+/* table tr:nth-child(-n+31) {
+    background-color: #eecd90;
+} */
+
+table tr:nth-last-child(-n+20) {
+    background-color: #ee9090;
+}
+
+table tr:nth-last-child(-n+10) {
+    background-color: #fc4040;
+}
+
+table tr:nth-child(-n+21) {
+    background-color: #eeec90;
+}
+
+table tr:nth-child(-n+11) {
+    background-color: #90EE90;
+}
+
+table tr:nth-child(2) {
+    background-color: #FFD700;
+}
+
+table tr:nth-child(3) {
+    background-color: #C0C0C0;
+}
+
+table tr:nth-child(4) {
+    background-color: #CD7F32;
+}
+
+table tr:first-child {
+    text-align: center;
+    background-color: #e5e5e5;
+}
+
+table tr:first-child td {
+    padding: 20px;
+    font-family: tahoma;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.tableContainer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start
+}
